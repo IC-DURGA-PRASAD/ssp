@@ -3,14 +3,14 @@
 *.log
 
 # Database dumps
-mysql-dump/
-*.sql
+#mysql-dump/
+#*.sql
 
 # Node modules
 node_modules/
 
 # Environment files
-.env
+#.env
 
 # OS files
 .DS_Store
