@@ -1,0 +1,16 @@
+# Docker artifacts
+*.json
+*.log
+
+# Database dumps
+mysql-dump/
+*.sql
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
